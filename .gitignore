@@ -1,0 +1,13 @@
+#logs
+Logs/
+*.log
+#Secrets
+.env
+cat > .gitignore << 'EOF'
+#logs
+Logs/
+*.log
+#Secrets
+.env
+# Temporarey files
+*.tmp
