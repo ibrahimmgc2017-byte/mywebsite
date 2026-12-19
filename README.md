@@ -3,3 +3,4 @@
 
 Updated by teammate
 - Linked style.css to index.html
+Teammate branch note
